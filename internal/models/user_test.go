@@ -204,8 +204,8 @@ func TestClaims_JWT(t *testing.T) {
 	secretKey := []byte("secret-key")
 
 	claims := models.Claims{
-		UserID: userID,
-		Email:  "user@example.com",
+		UserID:    userID,
+		Email:     "user@example.com",
 		ExpiresAt: jwt.NewNumericDate(time.Now().Add(time.Hour)),
 		IssuedAt:  jwt.NewNumericDate(time.Now()),
 		Issuer:    "test-issuer",

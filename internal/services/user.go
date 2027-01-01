@@ -125,8 +125,8 @@ func (s *userService) authenticateUser(ctx context.Context, email, password stri
 
 func (s *userService) generateAuthToken(user *models.User) (tokenString string, expiresIn int, err error) {
 	claims := &models.Claims{
-		UserID: user.ID,
-		Email:  user.Email,
+		UserID:    user.ID,
+		Email:     user.Email,
 		ExpiresAt: jwt.NewNumericDate(time.Now().Add(24 * time.Hour)),
 		IssuedAt:  jwt.NewNumericDate(time.Now()),
 	}

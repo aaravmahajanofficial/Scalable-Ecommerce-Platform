@@ -21,8 +21,8 @@ var testJwtKey = []byte("test-secret-key-123456789012345")
 
 func createTestToken(userID uuid.UUID, email string, duration time.Duration, key []byte, method jwt.SigningMethod) (string, error) {
 	claims := &models.Claims{
-		UserID: userID,
-		Email:  email,
+		UserID:    userID,
+		Email:     email,
 		ExpiresAt: jwt.NewNumericDate(time.Now().Add(duration)),
 		IssuedAt:  jwt.NewNumericDate(time.Now()),
 		NotBefore: jwt.NewNumericDate(time.Now()),
