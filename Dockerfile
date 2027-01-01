@@ -1,5 +1,5 @@
 # Stage 1 - Build
-FROM golang:1.27-bookworm AS build
+FROM golang:1.27.5-bookworm AS build
 
 WORKDIR /go/src/app
 

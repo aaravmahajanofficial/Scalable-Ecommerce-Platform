@@ -78,9 +78,7 @@ func checkStripeHealth(ctx context.Context, endpoint *Endpoint) error {
 	defer cancel()
 
 	params := &stripe.BalanceParams{
-		Params: stripe.Params{
-			Context: reqCtx,
-		},
+		Context: reqCtx,
 	}
 	_, err := balance.Get(params)
 	if err != nil {
