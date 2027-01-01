@@ -1,6 +1,6 @@
 module github.com/aaravmahajanofficial/scalable-ecommerce-platform
 
-go 1.26.5
+go 1.27.5
 
 require (
 	github.com/XSAM/otelsql v0.44.0
