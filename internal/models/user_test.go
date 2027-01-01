@@ -206,11 +206,9 @@ func TestClaims_JWT(t *testing.T) {
 	claims := models.Claims{
 		UserID: userID,
 		Email:  "user@example.com",
-		RegisteredClaims: jwt.RegisteredClaims{
-			ExpiresAt: jwt.NewNumericDate(time.Now().Add(time.Hour)),
-			IssuedAt:  jwt.NewNumericDate(time.Now()),
-			Issuer:    "test-issuer",
-		},
+		ExpiresAt: jwt.NewNumericDate(time.Now().Add(time.Hour)),
+		IssuedAt:  jwt.NewNumericDate(time.Now()),
+		Issuer:    "test-issuer",
 	}
 
 	token := jwt.NewWithClaims(jwt.SigningMethodHS256, claims)
